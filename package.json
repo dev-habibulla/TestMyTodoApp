@@ -1,0 +1,32 @@
+{
+  "name": "testmytodoapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "e2e": "detox test",
+    "e2e:android": "detox test --configuration android.emu.debug",
+    "e2e:ios": "detox test --configuration ios.sim.debug"
+  },
+  "dependencies": {
+    "expo": "~54.0.20",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  },
+  "private": true,
+  "devDependencies": {
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^13.3.3",
+    "detox": "^20.45.1",
+    "jest": "^30.2.0",
+    "jest-circus": "^30.2.0",
+    "jest-expo": "^54.0.13",
+    "react-test-renderer": "^19.1.0"
+  }
+}
